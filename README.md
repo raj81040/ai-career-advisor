@@ -1,73 +1,156 @@
-# React + TypeScript + Vite
+🚀 AI Career Advisor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI Career Advisor is a product-style web application that simulates an intelligent assistant for career-related queries.
+It provides structured, explainable, and actionable responses instead of simple chatbot replies.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌟 Features
 
-## React Compiler
+- 💬 Ask Career Questions
+  Example:
+  
+  - “Should I learn React or Java?”
+  - “What is the roadmap for frontend development?”
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ⚙️ Realistic Response States
+  
+  - ⏳ Processing (Analyzing…)
+  - ✅ Completed Response
+  - ❌ Error Handling
 
-## Expanding the ESLint configuration
+- 📊 Structured Results
+  
+  - Summary
+  - Key Insights
+  - Recommendation
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- 🎯 Confidence Indicator
+  
+  - Shows how reliable the response is
+  - Lower confidence for AI-only fallback
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- 🔍 Explanation Layer
+  
+  - Explains how the result was generated
+  - Improves transparency and trust
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- 📂 Data Transparency
+  
+  - Displays internal dataset used for reasoning
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- ⚡ Next Actions
+  
+  - Compare Skills
+  - View Roadmap
+  - Ask Follow-up Questions
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+🧠 How It Works
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+User Query
+   ↓
+Topic Detection
+   ↓
+If data exists → JSON Dataset + AI Logic
+Else → AI-only fallback
+   ↓
+Structured Response
+   ↓
+User can take next actions
+
+---
+
+🏗️ Tech Stack
+
+- Frontend: React (Vite)
+- State Management: React Hooks
+- HTTP / Logic: Custom Mock AI Service
+- Styling: Basic CSS / Inline styles
+
+---
+
+🤖 AI Simulation
+
+Due to API limitations, this project uses a mock AI service to simulate real AI behavior.
+
+The system:
+
+- Combines structured JSON data with simulated AI reasoning
+- Returns:
+  - Summary
+  - Insights
+  - Confidence score
+  - Explanation
+
+This approach demonstrates how real-world AI systems provide explainable and reliable outputs.
+
+---
+
+📦 Sample Dataset
+
+react: {
+  demand: "High",
+  salary: "6-12 LPA",
+  growth: "Fast"
+}
+
+---
+
+⚡ Actions Explained
+
+- Compare Skills
+  Allows users to compare technologies (e.g., React vs Angular)
+
+- View Roadmap
+  Provides a step-by-step learning path
+
+- Ask Follow-up
+  Enables users to continue the conversation with contextual queries
+
+---
+
+🚀 Getting Started
+
+1. Install dependencies
+
+npm install
+
+2. Run the project
+
+npm run dev
+
+---
+
+🎯 Key Highlights
+
+- Designed as a real product experience, not a demo
+- Combines data + AI logic
+- Handles uncertainty with confidence scores
+- Provides clear explanations and next steps
+- Supports dynamic interaction through follow-ups
+
+---
+
+🔮 Future Improvements
+
+- Integrate real AI APIs (Gemini / OpenAI)
+- Add real-time job market data
+- Improve UI with charts and analytics
+- Add conversation history
+
+---
+
+👨‍💻 Author
+
+Raj Tiwari
+Frontend Developer | Aspiring Full Stack Engineer
+
+---
+
+📌 Note
+
+This project focuses on user experience, explainability, and system design by simulating how modern AI-powered applications work in real-world scenarios.
+
+---
